@@ -19,7 +19,7 @@ export function exportAnswersCSV(
 ): void {
   const headers = [
     'candidate_name', 'current_role', 'years_experience', 'domain',
-    'mentor_name', 'date', 'question_id', 'section', 'question',
+    'date', 'question_id', 'section', 'question',
     'selected_option', 'selected_answer',
   ];
   const rows = [headers.join(',')];
@@ -33,7 +33,6 @@ export function exportAnswersCSV(
       candidate.currentRole,
       candidate.yearsExperience,
       candidate.domain,
-      candidate.mentorName,
       candidate.date,
       q.question_id,
       q.section,
@@ -43,7 +42,8 @@ export function exportAnswersCSV(
     ]));
   });
 
-  downloadCSV(rows.join('\n'), `QA_Career_Answers_${candidate.name || 'export'}.csv`);
+  const safeName = (candidate.name || 'export').replace(/\s+/g, '_');
+  downloadCSV(rows.join('\n'), `QA_Career_Answers_${safeName}.csv`);
 }
 
 export function exportResultCSV(
