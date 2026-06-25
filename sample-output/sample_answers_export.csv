@@ -1,0 +1,51 @@
+candidate_name,current_role,years_experience,domain,mentor_name,date,question_id,section,question,selected_option,selected_answer
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q1,Career Direction,What kind of role feels most natural for your next step?,A,QA Manager / Test Manager
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q2,Career Direction,What do you enjoy most in QA?,A,Planning testing and guiding the team
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q3,Career Direction,What gives you the most confidence at work?,A,Leading people and managing testing
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q4,Career Direction,What do you want more in your career now?,A,Leadership and respect
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q5,Career Direction,After one year what change would make you happy?,A,Promotion to QA Manager / Test Manager
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q6,Current Role Understanding,In your current role what do you mostly do?,A,Lead QA team and review testing progress
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q7,Current Role Understanding,Are you involved in release sign-off decisions?,A,Yes I actively give QA sign-off or recommendations
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q8,Current Role Understanding,How much do people depend on your judgment?,A,A lot especially for QA decisions
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q9,Current Role Understanding,What type of meetings are you most comfortable in?,A,QA status and test planning meetings
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q10,Current Role Understanding,What kind of work do you currently get appreciated for?,A,Team handling and QA ownership
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q11,Strength Discovery,What are you naturally good at?,A,Guiding testers and managing quality
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q12,Strength Discovery,What do juniors usually come to you for?,A,QA approach and testing guidance
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q13,Strength Discovery,What kind of problem can you solve best?,A,Testing is not organized
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q14,Strength Discovery,What is your biggest professional strength?,A,QA leadership
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q15,Strength Discovery,Which sentence sounds most like you?,A,"I can lead testing and make release-quality decisions."
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q16,Government Project Experience,What part of government projects do you understand well?,A,QA planning and test cycles
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q17,Government Project Experience,Have you worked with Requirement Traceability Matrix also called RTM?,C,Yes and I see it as important for compliance
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q18,Government Project Experience,Have you worked with UAT?,A,Yes I help plan and support UAT
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q19,Government Project Experience,Which government-project skill do you think is most valuable?,A,Quality ownership
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q20,Government Project Experience,Are you comfortable preparing QA status reports?,A,Yes with risks and recommendations
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q21,Leadership and Communication,Are you comfortable leading a QA team?,A,Yes I like it
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q22,Leadership and Communication,Are you comfortable speaking with clients or business users?,A,Yes for QA status and risks
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q23,Leadership and Communication,Can you explain quality risks to non-technical people?,A,Yes confidently
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q24,Leadership and Communication,How do you handle conflict with developers?,A,Focus on quality and release risk
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q25,Leadership and Communication,Do you enjoy mentoring junior QA members?,A,Yes I enjoy mentoring
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q26,Technical Comfort Without Coding,How comfortable are you with SQL?,B,I can validate data when needed
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q27,Technical Comfort Without Coding,How comfortable are you with API testing tools like Postman?,A,I understand the concept
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q28,Technical Comfort Without Coding,Which technical skill are you most open to learning?,A,Test strategy and metrics
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q29,Technical Comfort Without Coding,How do you feel about coding?,A,I do not want to become a coder
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q30,Technical Comfort Without Coding,Which statement fits you best?,A,I want to lead automation strategy not write code.
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q31,AI Readiness Without Coding,Have you used ChatGPT Copilot Gemini or similar AI tools?,A,Yes and I want to use them for QA leadership
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q32,AI Readiness Without Coding,What would you like AI to help you with first?,A,Test strategy and test planning
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q33,AI Readiness Without Coding,Would you be open to becoming an AI-enabled QA Lead?,A,Yes if it helps me lead better
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q34,AI Readiness Without Coding,What repetitive work would you like to reduce?,A,QA status preparation
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q35,AI Readiness Without Coding,What AI learning style would work best for you?,A,Use AI for QA leadership templates
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q36,Learning Capacity,How much time can you realistically give weekly?,B,3-5 hours
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q37,Learning Capacity,What learning format do you prefer?,A,Leadership coaching
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q38,Learning Capacity,What blocks your learning most?,A,Lack of clear career direction
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q39,Learning Capacity,How do you prefer feedback?,A,Direct and practical
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q40,Learning Capacity,Are you ready to learn non-coding modern QA skills?,A,Yes leadership skills
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q41,Resume and Market Positioning,What does your current resume mostly show?,A,QA Lead / Team Lead
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q42,Resume and Market Positioning,What should your resume highlight more?,A,Leadership team size releases handled
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q43,Resume and Market Positioning,Which achievement can you quantify best?,A,Team size handled
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q44,Resume and Market Positioning,What kind of role should recruiters see you as?,A,QA Manager / Test Manager
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q45,Resume and Market Positioning,Are you open to changing your LinkedIn positioning?,A,Yes toward QA leadership
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q46,Personal Motivation,Why do you want career growth now?,A,I want leadership growth
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q47,Personal Motivation,What is your biggest fear?,A,Being ignored despite experience
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q48,Personal Motivation,What kind of work drains you?,A,Repetitive execution without ownership
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q49,Personal Motivation,What kind of work gives you energy?,A,Leading and guiding people
+Rajan Mehta,Senior Manual QA Lead,25,Government IT Projects,Nikhil Joshi,2026-06-24,Q50,Personal Motivation,What support do you expect from a mentor?,A,Help me become a stronger QA leader
